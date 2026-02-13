@@ -1,37 +1,25 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { User, UserRound, Sparkles, Scissors, Gift } from "lucide-react";
+import { User, Sparkles, Gift } from "lucide-react";
 
 const categories = [
   {
     icon: User,
-    title: "Perfumaria Masculina",
-    description: "Fragrâncias sofisticadas para homens exigentes",
+    title: "Linha masculina",
+    description: "Fragrancias e cuidados para o publico masculino.",
     color: "bg-secondary",
-  },
-  {
-    icon: UserRound,
-    title: "Perfumaria Feminina",
-    description: "Aromas únicos que expressam personalidade",
-    color: "bg-primary",
   },
   {
     icon: Sparkles,
-    title: "Cosméticos e Skincare",
-    description: "Cuidados para uma pele radiante e saudável",
-    color: "bg-secondary",
-  },
-  {
-    icon: Scissors,
-    title: "Cuidados Capilares",
-    description: "Produtos profissionais para cabelos impecáveis",
+    title: "Banho/Cosméticos",
+    description: "Produtos para banho e cosmeticos de uso diario.",
     color: "bg-primary",
   },
   {
     icon: Gift,
-    title: "Kits e Presentes",
-    description: "Combinações perfeitas para momentos especiais",
+    title: "Perfumaria",
+    description: "Fragrancias selecionadas com qualidade premium.",
     color: "bg-secondary",
   },
 ];
@@ -53,7 +41,7 @@ export function CategoriesSection() {
             Nossas <span className="text-primary">Categorias</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Explore nosso portfólio completo de produtos importados de alta qualidade.
+            Explore nosso portfolio completo de produtos importados de alta qualidade.
           </p>
         </motion.div>
 

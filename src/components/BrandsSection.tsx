@@ -3,18 +3,16 @@ import { useInView } from "framer-motion";
 import { useRef } from "react";
 
 const brands = [
-  "Dolce & Gabbana",
-  "Carolina Herrera",
-  "Paco Rabanne",
-  "Jean Paul Gaultier",
-  "Valentino",
-  "Versace",
-  "Hugo Boss",
-  "Montblanc",
-  "Calvin Klein",
-  "Lancôme",
-  "Givenchy",
-  "Armani",
+  "Sentio",
+  "Instyle",
+  "Ng Perfumes",
+  "Parour",
+  "Lomani",
+  "Paris Bleu",
+  "Jean Pierre Sand",
+  "Fiorentino",
+  "Lady Venezia",
+  "Vivian Gray",
 ];
 
 export function BrandsSection() {
@@ -81,3 +79,4 @@ export function BrandsSection() {
     </section>
   );
 }
+
